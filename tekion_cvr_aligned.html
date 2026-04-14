@@ -122,9 +122,9 @@
 
   /* ── SYSTEM MAP ── */
   .system-map {
-    background: var(--bg-offwhite);
-    border-bottom: 1px solid var(--border);
-    padding: 10px 48px;
+    background: var(--navy);
+    border-bottom: 1px solid rgba(4,222,187,0.15);
+    padding: 9px 48px;
     display: flex;
     align-items: center;
     gap: 0;
@@ -134,19 +134,33 @@
     text-transform: uppercase;
     overflow-x: auto;
   }
-  .sm-label { color: var(--text-faint); margin-right: 14px; white-space: nowrap; flex-shrink: 0; }
+  .sm-label {
+    color: var(--teal);
+    margin-right: 16px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+  }
+  .sm-divider {
+    display: inline-block;
+    width: 1px; height: 12px;
+    background: rgba(255,255,255,0.15);
+    margin: 0 4px 0 0;
+    flex-shrink: 0;
+  }
   .sm-node { display: flex; align-items: center; gap: 0; flex-shrink: 0; }
   .sm-item {
     padding: 4px 12px; border-radius: 20px;
-    border: 1px solid var(--border-md);
-    color: var(--text-muted); white-space: nowrap;
-    background: #fff;
+    border: 1px solid rgba(255,255,255,0.12);
+    color: rgba(255,255,255,0.38); white-space: nowrap;
+    background: transparent;
   }
   .sm-item.active {
-    background: var(--teal-lt); border-color: var(--teal-border);
-    color: var(--teal-xdk); font-weight: 500;
+    background: rgba(4,222,187,0.12); border-color: rgba(4,222,187,0.35);
+    color: var(--teal); font-weight: 500;
   }
-  .sm-arrow { color: var(--text-faint); margin: 0 6px; font-size: 10px; }
+  .sm-arrow { color: rgba(255,255,255,0.18); margin: 0 6px; font-size: 10px; }
 
   /* ── BODY ── */
   .body { padding: 40px 48px 52px; }
@@ -545,7 +559,8 @@
 
   <!-- SYSTEM MAP -->
   <div class="system-map">
-    <span class="sm-label">CS System:</span>
+    <span class="sm-label">Tekion Value OS</span>
+    <span class="sm-divider"></span>
     <div class="sm-node">
       <span class="sm-item">Dealer Maturity Model</span>
       <span class="sm-arrow">→</span>
